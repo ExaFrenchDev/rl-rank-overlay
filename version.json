@@ -1,6 +1,6 @@
 {
-    "version":  "1.99",
-    "url":  "https://github.com/ExaFrenchDev/rl-rank-overlay/releases/download/v1.99/RLRankOverlay_Setup.exe",
-    "sha256":  "62c5583e6a00a70753e6cd75bc6195673419d318afa565fda37017337fdfbe8b",
-    "notes":  "Fix bugs"
+    "version":  "2.00",
+    "url":  "https://github.com/ExaFrenchDev/rl-rank-overlay/releases/download/v2.00/RLRankOverlay_Setup.exe",
+    "sha256":  "38a57d351239cff1be301218994896d0d1b2c3af22965b23bc075221fe35ae6a",
+    "notes":  "• New: the app is now available in French and English (FR/EN button)"
 }
