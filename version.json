@@ -1,5 +1,6 @@
 {
-    "version":  "1.96",
-    "url":  "https://github.com/ExaFrenchDev/rl-rank-overlay/releases/download/v1.96/RLRankOverlay_Setup.exe",
-    "sha256":  "e3f689ae78231c4155badae3b80609727fed6758ff2c72d4769b8a19a5d6a871"
+    "version":  "1.97",
+    "url":  "https://github.com/ExaFrenchDev/rl-rank-overlay/releases/download/v1.97/RLRankOverlay_Setup.exe",
+    "sha256":  "5024d3451a63dc1e0380b99962b4984e259e4ba16c402ec5833cc509545e05b4",
+    "notes":  "Fixing elements"
 }
