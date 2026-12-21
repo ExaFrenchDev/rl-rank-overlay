@@ -1,6 +1,6 @@
 {
-    "version":  "2.00",
-    "url":  "https://github.com/ExaFrenchDev/rl-rank-overlay/releases/download/v2.00/RLRankOverlay_Setup.exe",
-    "sha256":  "38a57d351239cff1be301218994896d0d1b2c3af22965b23bc075221fe35ae6a",
-    "notes":  "• New: the app is now available in French and English (FR/EN button)"
+    "version":  "2.1",
+    "url":  "https://github.com/ExaFrenchDev/rl-rank-overlay/releases/download/v2.1/RLRankOverlay_Setup.exe",
+    "sha256":  "58093f01408440e83b4e755f0bd8078c5964125b1ffe16c4453fbabfbf9418e2",
+    "notes":  "New: French and English (FR/EN button). Ranks are now placed next to player names, fixing orange background issues. Position is kept instead of being constantly recalculated. Close button keeps the overlay running while Rocket League is open. Improved launch with Rocket League."
 }
